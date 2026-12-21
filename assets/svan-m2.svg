@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none" role="img" aria-label="SVAN M2: a quadruped robot following a person">
+<style>
+.bot, .me { stroke: #fff; stroke-linecap: round; stroke-linejoin: round }
+.thigh, .shank { transform: rotate(var(--a)) }
+.ground { stroke: #fff; stroke-width: 4; stroke-linecap: round; stroke-dasharray: 34 22 6 22 }
+.box { stroke: #fff; stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; transform-box: fill-box; transform-origin: center }
+@media (prefers-reduced-motion: no-preference) {
+  .thigh { animation: thigh 1.1s linear infinite; animation-delay: calc(var(--p) * -1.1s) }
+  .shank { animation: shank 1.1s linear infinite; animation-delay: calc(var(--p) * -1.1s) }
+  .bob { animation: bob .55s ease-in-out infinite alternate }
+  .ground { animation: ground 1.1s linear infinite }
+  .cone { animation: cone 3.3s ease-in-out infinite alternate }
+  .box { animation: box 1.65s ease-in-out infinite alternate }
+  .me { animation: bob .55s ease-in-out -.3s infinite alternate }
+  .l1 { animation: walk 1.1s ease-in-out infinite alternate }
+  .l2 { animation: walk 1.1s ease-in-out infinite alternate-reverse }
+  @keyframes thigh { 0% { transform: rotate(12.3deg) } 4.17% { transform: rotate(16.5deg) } 8.33% { transform: rotate(20.5deg) } 12.5% { transform: rotate(24.3deg) } 16.67% { transform: rotate(27.9deg) } 20.83% { transform: rotate(31.3deg) } 25% { transform: rotate(34.5deg) } 29.17% { transform: rotate(37.4deg) } 33.33% { transform: rotate(40.1deg) } 37.5% { transform: rotate(42.5deg) } 41.67% { transform: rotate(44.6deg) } 45.83% { transform: rotate(46.4deg) } 50% { transform: rotate(47.8deg) } 54.17% { transform: rotate(53.9deg) } 58.33% { transform: rotate(58.2deg) } 62.5% { transform: rotate(60.4deg) } 66.67% { transform: rotate(60deg) } 70.83% { transform: rotate(57deg) } 75% { transform: rotate(51.6deg) } 79.17% { transform: rotate(44.6deg) } 83.33% { transform: rotate(37.1deg) } 87.5% { transform: rotate(29.8deg) } 91.67% { transform: rotate(23.2deg) } 95.83% { transform: rotate(17.4deg) } 100% { transform: rotate(12.3deg) } }
+  @keyframes shank { 0% { transform: rotate(-60.1deg) } 4.17% { transform: rotate(-62.9deg) } 8.33% { transform: rotate(-65.1deg) } 12.5% { transform: rotate(-66.8deg) } 16.67% { transform: rotate(-68deg) } 20.83% { transform: rotate(-68.7deg) } 25% { transform: rotate(-69deg) } 29.17% { transform: rotate(-68.7deg) } 33.33% { transform: rotate(-68deg) } 37.5% { transform: rotate(-66.8deg) } 41.67% { transform: rotate(-65.1deg) } 45.83% { transform: rotate(-62.9deg) } 50% { transform: rotate(-60.1deg) } 54.17% { transform: rotate(-71.3deg) } 58.33% { transform: rotate(-81.4deg) } 62.5% { transform: rotate(-90.2deg) } 66.67% { transform: rotate(-97.1deg) } 70.83% { transform: rotate(-101.6deg) } 75% { transform: rotate(-103.1deg) } 79.17% { transform: rotate(-101.6deg) } 83.33% { transform: rotate(-97.1deg) } 87.5% { transform: rotate(-90.2deg) } 91.67% { transform: rotate(-81.4deg) } 95.83% { transform: rotate(-71.3deg) } 100% { transform: rotate(-60.1deg) } }
+  @keyframes bob { from { transform: translateY(-2px) } to { transform: translateY(3px) } }
+  @keyframes ground { to { stroke-dashoffset: 168 } }
+  @keyframes cone { from { transform: rotate(-3deg) } to { transform: rotate(3deg) } }
+  @keyframes box { from { transform: scale(.985) } to { transform: scale(1.035) } }
+  @keyframes walk { from { transform: rotate(20deg) } to { transform: rotate(-20deg) } }
+}
+</style>
+<defs>
+<linearGradient id="field" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#000a5c"/><stop offset="0.33" stop-color="#0034bd"/><stop offset="0.67" stop-color="#0079ee"/><stop offset="1" stop-color="#00b4ff"/></linearGradient>
+<clipPath id="card"><rect width="800" height="450" rx="22"/></clipPath>
+<linearGradient id="beam" gradientUnits="userSpaceOnUse" x1="0" x2="300"><stop stop-color="#fff" stop-opacity=".5"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+</defs>
+<g clip-path="url(#card)">
+<rect width="800" height="450" fill="url(#field)"/>
+<path class="ground" d="M-200 352H1000" opacity=".75"/>
+<g transform="translate(400 208)"><path class="cone" d="M0 0L300 -112V128Z" fill="url(#beam)"/></g>
+<g transform="translate(232 226)">
+<g class="bot"><g transform="translate(-74 0)" opacity=".45"><g class="thigh" style="--p:0.5;--a:47.8deg"><path d="M0 0V74" stroke-width="22"/><g transform="translate(0 74)"><g class="shank" style="--p:0.5;--a:-60.1deg"><path d="M0 0V70" stroke-width="13"/></g></g></g></g><g transform="translate(92 0)" opacity=".45"><g class="thigh" style="--p:0;--a:12.3deg"><path d="M0 0V74" stroke-width="22"/><g transform="translate(0 74)"><g class="shank" style="--p:0;--a:-60.1deg"><path d="M0 0V70" stroke-width="13"/></g></g></g></g></g>
+<g class="bob"><rect x="-128" y="-48" width="262" height="68" rx="22" fill="#fff"/><rect x="118" y="-40" width="56" height="44" rx="14" fill="#fff"/><rect x="148" y="-29" width="17" height="22" rx="8.5" fill="#0046cf"/><rect x="-62" y="-66" width="92" height="26" rx="9" fill="#fff"/><path d="M-96 -14H60" stroke="#0046cf" stroke-width="5" stroke-linecap="round" opacity=".3"/></g>
+<g class="bot"><g transform="translate(-92 0)"><g class="thigh" style="--p:0;--a:12.3deg"><path d="M0 0V74" stroke-width="22"/><g transform="translate(0 74)"><g class="shank" style="--p:0;--a:-60.1deg"><path d="M0 0V70" stroke-width="13"/></g></g></g></g><g transform="translate(74 0)"><g class="thigh" style="--p:0.5;--a:47.8deg"><path d="M0 0V74" stroke-width="22"/><g transform="translate(0 74)"><g class="shank" style="--p:0.5;--a:-60.1deg"><path d="M0 0V70" stroke-width="13"/></g></g></g></g></g>
+</g>
+<g transform="translate(640 222)">
+<g class="me"><circle cy="-64" r="20" fill="#fff" stroke="none"/><path d="M0 -26V38" stroke-width="30"/>
+<g transform="translate(0 44)"><path class="l1" d="M0 0V74" stroke-width="15"/><path class="l2" d="M0 0V74" stroke-width="15"/></g></g>
+<path class="box" d="M-66 -76V-104H-38M38 -104H66V-76M66 104V132H38M-38 132H-66V104"/>
+</g>
+</g>
+</svg>

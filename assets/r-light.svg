@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 460" fill="none" role="img" aria-label="Rushil Vishwakarma">
+<style>
+.x { transform: translate(calc(var(--i) * -15px + 335px), 0) }
+.y { transform: translate(0, calc(sin(var(--i) * .16) * 40px)) }
+#r { stroke: #ffffff; stroke-opacity: 0.55; stroke-width: .35 }
+@media (prefers-reduced-motion: no-preference) {
+  .x { animation: x 8s cubic-bezier(.55, 0, .45, 1) infinite alternate; animation-delay: calc(var(--i) * .06s - 83s) }
+  .y { animation: y 2.1s ease-in-out infinite alternate; animation-delay: calc(var(--i) * .06s - 92s) }
+}
+@keyframes x { from { transform: translate(-480px, 0) } to { transform: translate(480px, 0) } }
+@keyframes y { from { transform: translate(0, -40px) } to { transform: translate(0, 40px) } }
+</style>
+<defs>
+<path id="r" d="M8.74,-11.38c0.93,-1.37 1.40,-2.91 1.40,-4.62c0,-1.71 -0.46,-3.25 -1.40,-4.62c-0.84,-1.37 -2.00,-2.44 -3.50,-3.21c-0.17,-0.10 -0.35,-0.19 -0.53,-0.28l-0.52,0c-1.06,-0.45 -2.22,-0.68 -3.47,-0.68l-22.91,0l0,18.17l22.91,0c1.70,0 3.24,-0.38 4.60,-1.15c1.07,-0.65 1.99,-1.52 2.71,-2.55c0.26,-0.32 0.50,-0.66 0.72,-1.02zM24.78,-40.34c4.65,2.57 8.35,6.08 11.08,10.54c2.82,4.37 4.24,9.3 4.24,14.78c0,5.4 -1.41,10.32 -4.24,14.78c-2.73,4.37 -6.43,7.88 -11.08,10.54c-0.00,0.00 -0.00,0.00 -0.01,0.00v-9.74c-2.43,3.61 -5.55,6.58 -9.36,8.89c-2.62,1.54 -5.45,2.62 -8.49,3.23l17.85,21.58v-10.42l18.43,20.93h-25.18l-0.00,-0.00l-7.73,-0.00l-4.53,-5.02l-21.88,-26.46l-6.08,0v31.48h-15.69v-0.00h-5.3v-89.59h43.90c5.46,0 10.36,1.28 14.72,3.84c3.80,2.23 6.92,5.19 9.36,8.86l0,-8.25c0.00,0.00 0.00,0.00 0.01,0.00z" transform="scale(3.3)"/>
+<linearGradient id="face" gradientUnits="userSpaceOnUse" x1="-30" y1="-44" x2="34" y2="46"><stop offset="0.00" stop-color="#000b66"/><stop offset="0.33" stop-color="#0038c4"/><stop offset="0.67" stop-color="#0084f5"/><stop offset="1.00" stop-color="#00b7ff"/></linearGradient>
+</defs>
+<g transform="translate(750 230)">
+<g class="x" style="--i:45"><g class="y"><use href="#r" fill="#c4e8ff"/></g></g>
+<g class="x" style="--i:44"><g class="y"><use href="#r" fill="#bbe4ff"/></g></g>
+<g class="x" style="--i:43"><g class="y"><use href="#r" fill="#b1e1ff"/></g></g>
+<g class="x" style="--i:42"><g class="y"><use href="#r" fill="#a8ddff"/></g></g>
+<g class="x" style="--i:41"><g class="y"><use href="#r" fill="#9ed9ff"/></g></g>
+<g class="x" style="--i:40"><g class="y"><use href="#r" fill="#95d5ff"/></g></g>
+<g class="x" style="--i:39"><g class="y"><use href="#r" fill="#8bd2ff"/></g></g>
+<g class="x" style="--i:38"><g class="y"><use href="#r" fill="#82ceff"/></g></g>
+<g class="x" style="--i:37"><g class="y"><use href="#r" fill="#79caff"/></g></g>
+<g class="x" style="--i:36"><g class="y"><use href="#r" fill="#6fc6ff"/></g></g>
+<g class="x" style="--i:35"><g class="y"><use href="#r" fill="#66c3ff"/></g></g>
+<g class="x" style="--i:34"><g class="y"><use href="#r" fill="#5cbfff"/></g></g>
+<g class="x" style="--i:33"><g class="y"><use href="#r" fill="#54bafe"/></g></g>
+<g class="x" style="--i:32"><g class="y"><use href="#r" fill="#4cb4fd"/></g></g>
+<g class="x" style="--i:31"><g class="y"><use href="#r" fill="#44affb"/></g></g>
+<g class="x" style="--i:30"><g class="y"><use href="#r" fill="#3ca9fa"/></g></g>
+<g class="x" style="--i:29"><g class="y"><use href="#r" fill="#34a4f9"/></g></g>
+<g class="x" style="--i:28"><g class="y"><use href="#r" fill="#2c9ef7"/></g></g>
+<g class="x" style="--i:27"><g class="y"><use href="#r" fill="#2499f6"/></g></g>
+<g class="x" style="--i:26"><g class="y"><use href="#r" fill="#1c93f5"/></g></g>
+<g class="x" style="--i:25"><g class="y"><use href="#r" fill="#148ef3"/></g></g>
+<g class="x" style="--i:24"><g class="y"><use href="#r" fill="#0c88f2"/></g></g>
+<g class="x" style="--i:23"><g class="y"><use href="#r" fill="#0483f1"/></g></g>
+<g class="x" style="--i:22"><g class="y"><use href="#r" fill="#007dee"/></g></g>
+<g class="x" style="--i:21"><g class="y"><use href="#r" fill="#0078eb"/></g></g>
+<g class="x" style="--i:20"><g class="y"><use href="#r" fill="#0072e8"/></g></g>
+<g class="x" style="--i:19"><g class="y"><use href="#r" fill="#006de5"/></g></g>
+<g class="x" style="--i:18"><g class="y"><use href="#r" fill="#0067e2"/></g></g>
+<g class="x" style="--i:17"><g class="y"><use href="#r" fill="#0062df"/></g></g>
+<g class="x" style="--i:16"><g class="y"><use href="#r" fill="#005cdc"/></g></g>
+<g class="x" style="--i:15"><g class="y"><use href="#r" fill="#0057d9"/></g></g>
+<g class="x" style="--i:14"><g class="y"><use href="#r" fill="#0051d6"/></g></g>
+<g class="x" style="--i:13"><g class="y"><use href="#r" fill="#004cd2"/></g></g>
+<g class="x" style="--i:12"><g class="y"><use href="#r" fill="#0046cf"/></g></g>
+<g class="x" style="--i:11"><g class="y"><use href="#r" fill="#0041cc"/></g></g>
+<g class="x" style="--i:10"><g class="y"><use href="#r" fill="#003dc6"/></g></g>
+<g class="x" style="--i:9"><g class="y"><use href="#r" fill="#003ac0"/></g></g>
+<g class="x" style="--i:8"><g class="y"><use href="#r" fill="#0036ba"/></g></g>
+<g class="x" style="--i:7"><g class="y"><use href="#r" fill="#0032b4"/></g></g>
+<g class="x" style="--i:6"><g class="y"><use href="#r" fill="#002eaf"/></g></g>
+<g class="x" style="--i:5"><g class="y"><use href="#r" fill="#002ba9"/></g></g>
+<g class="x" style="--i:4"><g class="y"><use href="#r" fill="#0027a3"/></g></g>
+<g class="x" style="--i:3"><g class="y"><use href="#r" fill="#00239d"/></g></g>
+<g class="x" style="--i:2"><g class="y"><use href="#r" fill="#001f98"/></g></g>
+<g class="x" style="--i:1"><g class="y"><use href="#r" fill="#001c92"/></g></g>
+<g class="x" style="--i:0"><g class="y"><use href="#r" fill="url(#face)"/></g></g>
+</g>
+</svg>

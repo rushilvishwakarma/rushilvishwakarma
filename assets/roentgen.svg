@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none" role="img" aria-label="Roentgen: a solar flare and its X-ray light curve">
+<style>
+.ring { stroke: #fff; stroke-linecap: round }
+.loop { stroke: #fff; stroke-linecap: round; transform-origin: 0 0 }
+.curve { stroke: #fff; stroke-width: 4.5; stroke-linejoin: round; stroke-linecap: round; stroke-dasharray: 1 1 }
+@media (prefers-reduced-motion: no-preference) {
+  .ring { animation: spin calc(150s + var(--i) * 30s) linear infinite }
+  .curve { animation: draw 9s linear infinite }
+  .burst { animation: burst 9s linear infinite }
+  .glow { animation: glow 9s linear infinite }
+  @keyframes spin { to { transform: rotate(360deg) } }
+  @keyframes draw { 0% { stroke-dashoffset: 1; opacity: 1 } 72%, 92% { stroke-dashoffset: 0; opacity: 1 } 99%, 100% { stroke-dashoffset: 0; opacity: 0 } }
+  @keyframes burst { 0%, 42.3% { transform: scale(0) } 50.3% { transform: scale(1.08) } 54.3%, 88% { transform: scale(1) } 97%, 100% { transform: scale(0) } }
+  @keyframes glow { 0%, 42.3% { opacity: .25 } 49.3% { opacity: 1 } 88% { opacity: .55 } 100% { opacity: .25 } }
+}
+</style>
+<defs>
+<linearGradient id="field" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00063a"/><stop offset="0.33" stop-color="#000f6e"/><stop offset="0.67" stop-color="#0034bd"/><stop offset="1" stop-color="#0058da"/></linearGradient>
+<clipPath id="card"><rect width="800" height="450" rx="22"/></clipPath>
+<radialGradient id="sun" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="385"><stop offset=".55" stop-color="#0a5be0"/><stop offset=".9" stop-color="#27a8ff"/><stop offset="1" stop-color="#8fe0ff"/></radialGradient>
+<radialGradient id="hot"><stop stop-color="#fff" stop-opacity=".95"/><stop offset=".35" stop-color="#8fe0ff" stop-opacity=".55"/><stop offset="1" stop-color="#8fe0ff" stop-opacity="0"/></radialGradient>
+</defs>
+<g clip-path="url(#card)">
+<rect width="800" height="450" fill="url(#field)"/>
+<g transform="translate(532 279) rotate(20)">
+<circle class="glow" r="165" fill="url(#hot)" opacity=".8"/>
+<g class="burst">
+<path class="loop" d="M-62 26C-74 -66 34 -112 58 24" stroke-width="3" opacity=".6"/>
+<path class="loop" d="M-46 24C-52 -44 30 -84 44 22" stroke-width="5" opacity=".85"/>
+<path class="loop" d="M-28 22C-32 -20 20 -52 28 20" stroke-width="8"/>
+</g>
+</g>
+<g transform="translate(400 640)">
+<circle r="385" fill="url(#sun)"/>
+<circle class="ring" style="--i:0" r="372" stroke-width="3.4" stroke-dasharray="0 15" opacity="0.95"/>
+<circle class="ring" style="--i:1" r="351" stroke-width="4.5" stroke-dasharray="0 16.4" opacity="0.85"/>
+<circle class="ring" style="--i:2" r="330" stroke-width="5.7" stroke-dasharray="0 17.8" opacity="0.75"/>
+<circle class="ring" style="--i:3" r="309" stroke-width="6.8" stroke-dasharray="0 19.2" opacity="0.65"/>
+<circle class="ring" style="--i:4" r="288" stroke-width="8" stroke-dasharray="0 20.6" opacity="0.55"/>
+<circle class="ring" style="--i:5" r="267" stroke-width="9.2" stroke-dasharray="0 22" opacity="0.45"/>
+<circle class="ring" style="--i:6" r="246" stroke-width="10.3" stroke-dasharray="0 23.4" opacity="0.35"/>
+</g>
+<path class="curve" pathLength="1" d="M-10 207.3L-7 207.7L-4 211.2L-1 214.5L2 214.7L5 213.6L8 213.9L11 214.8L14 213.8L17 211.7L20 211.7L23 214.1L26 215.4L29 213.6L32 211.1L35 210.5L38 210.3L41 208.4L44 206.4L47 207.6L50 211.3L53 213.6L56 213.2L59 212.9L62 214.2L65 214.7L68 213L71 211.3L74 212.6L77 215.3L80 215.6L83 213.5L86 212L89 212L92 210.8L95 207.8L98 206.1L101 208.1L104 211.3L107 212.3L110 211.9L113 212.6L116 214.3L119 214L122 211.9L125 211.2L128 213.5L131 215.7L134 214.7L137 211L140 205.4L143 195.6L146 181.4L149 170L152 171.3L155 177.5L158 183.1L161 186.1L164 188.8L167 192.9L170 196.4L173 197.1L176 196.8L179 198.9L182 203.2L185 205.9L188 206.2L191 206.4L194 207.9L197 208.1L200 205.4L203 202.6L206 203.1L209 205.7L212 207L215 206.8L218 207.9L221 210.3L224 211.2L227 209.3L230 208.2L233 210.1L236 213.1L239 214L242 213.5L245 214.2L248 215.4L251 214L254 210.1L257 207.6L260 208.3L263 209.7L266 209.4L269 208.9L272 210.6L275 212.6L278 212L281 209.6L284 209.2L287 211.7L290 213.9L293 214L296 214.1L299 215.3L302 214.4L305 206.7L308 192.2L311 174.4L314 157.6L317 147.1L320 149.3L323 155.2L326 162.5L329 168.4L332 170.8L335 172.4L338 176.5L341 182.1L344 186.1L347 188.6L350 192.4L353 197.1L356 199.4L359 198.1L362 196.6L365 197.5L368 199.3L371 199.5L374 199.2L377 201.2L380 204.2L383 205L386 203.1L389 202.2L392 204.1L395 206.4L398 207.1L401 208L404 211.1L407 214.3L410 214.1L413 211.4L416 209.7L419 210.1L422 210.1L425 208.5L428 207.9L431 209.8L434 211.7L437 210.5L440 207.8L443 207.2L446 208.8L449 209.5L452 209.3L455 210.7L458 214.4L461 216.9L464 215.8L467 213.4L470 212.8L473 213.1L476 211.9L479 209.9L482 210.2L485 212.4L488 213.1L491 210.7L494 207.9L497 206.6L500 203.7L503 194.4L506 177.3L509 152.9L512 121.9L515 88.1L518 62.2L521 58.7L524 67.8L527 75.9L530 81.7L533 87.4L536 95.6L539 104.3L542 109.9L545 113L548 116.9L551 122.4L554 127.1L557 130.2L560 134.6L563 142L566 149.5L569 153.8L572 156L575 159.2L578 163.1L581 165.1L584 165.5L587 167.6L590 172.2L593 176L596 176.7L599 176.3L602 177.5L605 179.4L608 179.6L611 179.2L614 181.7L617 186.8L620 190.9L623 192L626 192.8L629 195L632 196.8L635 196.1L638 195L641 196.6L644 200.1L647 201.5L650 200.3L653 199.3L656 200L659 199.8L662 197.7L665 196.4L668 198.7L671 202.6L674 204.6L677 204.7L680 205.7L683 207.8L686 208.1L689 206.3L692 205.4L695 207.7L698 210.3L701 210.3L704 208.8L707 208.5L710 208.8L713 207.1L716 203.8L719 202.8L722 205.2L725 208L728 208.5L731 208.6L734 210.3L737 212.1L740 211.3L743 209.1L746 209.3L749 212L752 213.9L755 213.2L758 212.3L761 212.8L764 212.5L767 209.5L770 206.1L773 205.8L776 208.1L779 209.4L782 209.2L785 209.8L788 212.1L791 213.1L794 211.3L797 209.6L800 211L803 213.7L806 214.6L809 213.9"/>
+</g>
+</svg>
